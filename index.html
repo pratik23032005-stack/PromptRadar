@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptRadar – AI Image Transformation Prompts Library</title>
+  <meta name="description"
+    content="Discover, copy, and use the best AI image transformation prompts. Browse our curated library of anime, cinematic, 3D Pixar, and more AI art styles." />
+  <meta name="keywords"
+    content="AI prompts, image transformation, AI art, anime prompts, cinematic prompts, 3D Pixar prompts, Midjourney, ChatGPT, DALL-E" />
+  <meta property="og:title" content="PromptRadar – AI Image Transformation Prompts" />
+  <meta property="og:description"
+    content="Your go-to library for the best AI image transformation prompts. Copy, paste, create." />
+  <meta property="og:type" content="website" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#8b5cf6', dark: '#7c3aed', light: '#a78bfa' },
+            surface: { DEFAULT: '#111118', card: '#16161f', border: '#23233a' }
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #08080d;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #a78bfa 0%, #6366f1 50%, #8b5cf6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .card-hover {
+      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 0 40px rgba(139, 92, 246, .12);
+      border-color: rgba(139, 92, 246, .4);
+    }
+
+    .hero-glow {
+      position: absolute;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 700px;
+      height: 400px;
+      background: radial-gradient(ellipse, rgba(139, 92, 246, .18) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .btn-glow:hover {
+      box-shadow: 0 0 25px rgba(139, 92, 246, .35);
+    }
+
+    .thumb-img {
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+
+<body class="text-gray-300 font-sans antialiased">
+
+  <nav class="fixed top-0 w-full z-50 bg-[#08080d]/80 backdrop-blur-xl border-b border-surface-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-2">
+          <span class="text-2xl">📡</span>
+          <span class="text-xl font-bold text-white">Prompt<span class="text-brand">Radar</span></span>
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="text-white font-medium hover:text-brand transition">Home</a>
+          <a href="library.html" class="text-gray-400 hover:text-white transition">Library</a>
+          <a href="#categories" class="text-gray-400 hover:text-white transition">Categories</a>
+          <a href="#get-prompts"
+            class="bg-brand hover:bg-brand-dark text-white px-5 py-2 rounded-lg font-medium transition btn-glow">Get
+            Free Prompts</a>
+        </div>
+        <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')"
+          class="md:hidden text-gray-400 hover:text-white">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-surface-border mt-2 pt-4">
+        <a href="index.html" class="block py-2 text-white font-medium">Home</a>
+        <a href="library.html" class="block py-2 text-gray-400 hover:text-white">Library</a>
+        <a href="#categories" class="block py-2 text-gray-400 hover:text-white">Categories</a>
+        <a href="#get-prompts" class="block mt-3 bg-brand text-white text-center px-5 py-2 rounded-lg font-medium">Get
+          Free Prompts</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="relative pt-32 pb-20 sm:pt-40 sm:pb-28 overflow-hidden">
+    <div class="hero-glow"></div>
+    <div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
+      <div class="inline-flex items-center gap-2 bg-brand/10 border border-brand/20 rounded-full px-4 py-1.5 mb-6">
+        <span class="w-2 h-2 bg-brand rounded-full animate-pulse"></span>
+        <span class="text-sm text-brand-light font-medium">AI Prompt Intelligence Platform</span>
+      </div>
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+        Discover & Copy<br /><span class="gradient-text">AI Transformation Prompts</span>
+      </h1>
+      <p class="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto mb-10">
+        The structured, searchable library of viral AI image prompts. Find the perfect prompt, copy it, and create
+        stunning AI art in seconds.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="library.html"
+          class="bg-brand hover:bg-brand-dark text-white px-8 py-3.5 rounded-xl font-semibold text-lg transition btn-glow">
+          Browse Library →
+        </a>
+        <a href="#get-prompts"
+          class="bg-surface-card hover:bg-surface-border text-white px-8 py-3.5 rounded-xl font-semibold text-lg border border-surface-border transition">
+          Get 25 Free Prompts
+        </a>
+      </div>
+      <div class="mt-12 flex items-center justify-center gap-8 text-sm text-gray-500">
+        <span class="flex items-center gap-2">✅ 100% Free</span>
+        <span class="flex items-center gap-2">⚡ Copy & Paste</span>
+        <span class="flex items-center gap-2">🎯 SEO Optimized</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">🔥 Trending Prompts</h2>
+        <p class="text-gray-400 text-lg">The most popular AI transformation prompts right now</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <a href="cinematic/double-exposure-desert.html"
+          class="group bg-surface-card border border-surface-border rounded-2xl overflow-hidden card-hover">
+          <div
+            class="aspect-[4/3] relative overflow-hidden bg-gradient-to-br from-orange-900/60 via-amber-800/40 to-yellow-900/60">
+            <img src="assets/images/thumnails/double-exposure-desert-thumb.png"
+              alt="Double exposure desert portrait at golden hour" class="thumb-img"
+              onerror="this.style.display='none'" />
+            <div
+              class="absolute top-3 right-3 bg-red-500/90 text-white text-xs font-bold px-2.5 py-1 rounded-full z-10">
+              VIRAL</div>
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-semibold text-amber-400 bg-amber-400/10 px-3 py-1 rounded-full">Cinematic</span>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-amber-400 transition">Double Exposure Desert
+              Portrait</h3>
+            <p class="text-gray-400 text-sm mt-2 leading-relaxed">Ultra realistic double exposure effect with desert
+              highway and golden hour sunset.</p>
+          </div>
+        </a>
+
+        <a href="cinematic/dramatic-sunset-hdr.html"
+          class="group bg-surface-card border border-surface-border rounded-2xl overflow-hidden card-hover">
+          <div
+            class="aspect-[4/3] relative overflow-hidden bg-gradient-to-br from-rose-900/60 via-pink-800/40 to-orange-900/60">
+            <img src="assets/images/thumnails/dramatic-sunset-hdr-thumb.png" alt="Dramatic sunset HDR transformation"
+              class="thumb-img" onerror="this.style.display='none'" />
+            <div
+              class="absolute top-3 right-3 bg-amber-500/90 text-white text-xs font-bold px-2.5 py-1 rounded-full z-10">
+              HOT</div>
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-semibold text-amber-400 bg-amber-400/10 px-3 py-1 rounded-full">Cinematic</span>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-rose-400 transition">Dramatic Sunset HDR
+              Transform</h3>
+            <p class="text-gray-400 text-sm mt-2 leading-relaxed">Transform any image into dramatic sunset HDR while
+              preserving 100% original content.</p>
+          </div>
+        </a>
+
+        <a href="cinematic/coffee-shop-portrait.html"
+          class="group bg-surface-card border border-surface-border rounded-2xl overflow-hidden card-hover">
+          <div
+            class="aspect-[4/3] relative overflow-hidden bg-gradient-to-br from-amber-900/60 via-yellow-800/40 to-orange-900/60">
+            <img src="assets/images/thumnails/coffee-shop-thumb.png" alt="Cinematic coffee shop portrait"
+              class="thumb-img" onerror="this.style.display='none'" />
+            <div
+              class="absolute top-3 right-3 bg-cyan-500/90 text-white text-xs font-bold px-2.5 py-1 rounded-full z-10">
+              NEW</div>
+          </div>
+          <div class="p-6">
+            <span class="text-xs font-semibold text-amber-400 bg-amber-400/10 px-3 py-1 rounded-full">Cinematic</span>
+            <h3 class="text-lg font-bold text-white mt-3 group-hover:text-amber-400 transition">Coffee Shop Cinematic
+              Portrait</h3>
+            <p class="text-gray-400 text-sm mt-2 leading-relaxed">Hyper realistic 35mm film photography in a quiet
+              coffee shop setting.</p>
+          </div>
+        </a>
+
+      </div>
+      <div class="text-center mt-12">
+        <a href="library.html" class="text-brand hover:text-brand-light font-semibold text-lg transition">View All
+          Prompts →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" class="py-20 bg-surface/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">📂 Browse by Category</h2>
+        <p class="text-gray-400 text-lg">Find the perfect prompt style for your next creation</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+
+        <a href="anime/sasuke-susanoo.html"
+          class="bg-surface-card border border-surface-border rounded-2xl p-8 text-center card-hover group">
+          <span class="text-4xl block mb-4">🎌</span>
+          <h3 class="text-white font-bold text-lg group-hover:text-brand transition">Anime</h3>
+          <p class="text-gray-500 text-sm mt-2">1 prompt</p>
+        </a>
+
+        <a href="library.html#cinematic"
+          class="bg-surface-card border border-surface-border rounded-2xl p-8 text-center card-hover group">
+          <span class="text-4xl block mb-4">🎬</span>
+          <h3 class="text-white font-bold text-lg group-hover:text-amber-400 transition">Cinematic</h3>
+          <p class="text-gray-500 text-sm mt-2">5 prompts</p>
+        </a>
+
+        <a href="pixar/3d-pixar-character.html"
+          class="bg-surface-card border border-surface-border rounded-2xl p-8 text-center card-hover group">
+          <span class="text-4xl block mb-4">🧸</span>
+          <h3 class="text-white font-bold text-lg group-hover:text-cyan-400 transition">3D / Pixar</h3>
+          <p class="text-gray-500 text-sm mt-2">1 prompt</p>
+        </a>
+
+        <div class="bg-surface-card border border-dashed border-surface-border rounded-2xl p-8 text-center opacity-50">
+          <span class="text-4xl block mb-4">💑</span>
+          <h3 class="text-gray-400 font-bold text-lg">Couple Styles</h3>
+          <p class="text-gray-600 text-sm mt-2">Coming Soon</p>
+        </div>
+
+        <div class="bg-surface-card border border-dashed border-surface-border rounded-2xl p-8 text-center opacity-50">
+          <span class="text-4xl block mb-4">🧑</span>
+          <h3 class="text-gray-400 font-bold text-lg">Realistic Portrait</h3>
+          <p class="text-gray-600 text-sm mt-2">Coming Soon</p>
+        </div>
+
+        <div class="bg-surface-card border border-dashed border-surface-border rounded-2xl p-8 text-center opacity-50">
+          <span class="text-4xl block mb-4">🦸</span>
+          <h3 class="text-gray-400 font-bold text-lg">Action Figure</h3>
+          <p class="text-gray-600 text-sm mt-2">Coming Soon</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">⚡ How It Works</h2>
+        <p class="text-gray-400 text-lg">Three simple steps to stunning AI art</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div
+            class="w-16 h-16 bg-brand/10 border border-brand/20 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <span class="text-2xl">🔍</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">1. Find a Prompt</h3>
+          <p class="text-gray-400 text-sm">Browse our categorized library of AI transformation prompts.</p>
+        </div>
+        <div class="text-center">
+          <div
+            class="w-16 h-16 bg-brand/10 border border-brand/20 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <span class="text-2xl">📋</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">2. Copy the Prompt</h3>
+          <p class="text-gray-400 text-sm">One click to copy. Paste it into your favorite AI tool.</p>
+        </div>
+        <div class="text-center">
+          <div
+            class="w-16 h-16 bg-brand/10 border border-brand/20 rounded-2xl flex items-center justify-center mx-auto mb-5">
+            <span class="text-2xl">✨</span>
+          </div>
+          <h3 class="text-white font-bold text-lg mb-2">3. Create AI Art</h3>
+          <p class="text-gray-400 text-sm">Upload your photo + prompt and watch the magic happen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="get-prompts" class="py-20">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div
+        class="bg-gradient-to-br from-brand-dark/30 to-indigo-900/30 border border-brand/20 rounded-3xl p-8 sm:p-12 text-center">
+        <span class="text-5xl block mb-5">🎁</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Get 25 Viral AI Prompts Free</h2>
+        <p class="text-gray-400 text-lg mb-8 max-w-xl mx-auto">Join our list and receive a curated pack of 25 trending
+          AI transformation prompts — completely free.</p>
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST"
+          class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+          <input type="email" name="email" required placeholder="Enter your email"
+            class="flex-1 bg-[#08080d] border border-surface-border rounded-xl px-5 py-3.5 text-white placeholder-gray-500 focus:outline-none focus:border-brand transition" />
+          <button type="submit"
+            class="bg-brand hover:bg-brand-dark text-white px-8 py-3.5 rounded-xl font-semibold transition btn-glow whitespace-nowrap">Send
+            Me Prompts</button>
+        </form>
+        <p class="text-gray-600 text-xs mt-4">No spam. Unsubscribe anytime. We respect your privacy.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-surface-border py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">📡</span>
+          <span class="text-lg font-bold text-white">Prompt<span class="text-brand">Radar</span></span>
+        </div>
+        <div class="flex items-center gap-6 text-sm text-gray-500">
+          <a href="index.html" class="hover:text-white transition">Home</a>
+          <a href="library.html" class="hover:text-white transition">Library</a>
+          <a href="#get-prompts" class="hover:text-white transition">Free Prompts</a>
+        </div>
+        <p class="text-gray-600 text-sm">© 2025 PromptRadar. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
