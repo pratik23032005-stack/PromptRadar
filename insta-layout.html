@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Insta Layout – 3×3 Editorial Photo Grid AI Prompt | PromptRadar</title>
+    <meta name="description"
+        content="Create a stunning 3×3 Instagram editorial photo grid with 9 unique shots — portraits, full-body, close-ups, B&W. AI prompt for Midjourney, ChatGPT & DALL-E." />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { DEFAULT: '#8b5cf6', dark: '#7c3aed' },
+                        surface: { DEFAULT: '#111118', card: '#16161f', border: '#23233a' },
+                        accent: { DEFAULT: '#14b8a6', dark: '#0d9488' }
+                    }, fontFamily: { sans: ['Inter', 'ui-sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            background: #08080d;
+            font-family: 'Inter', sans-serif
+        }
+
+        .btn-glow:hover {
+            box-shadow: 0 0 25px rgba(20, 184, 166, .4)
+        }
+
+        .btn-brand-glow:hover {
+            box-shadow: 0 0 25px rgba(139, 92, 246, .35)
+        }
+
+        .card-hover {
+            transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease
+        }
+
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 40px rgba(139, 92, 246, .12);
+            border-color: rgba(139, 92, 246, .4)
+        }
+
+        .copied-flash {
+            animation: flash .4s ease
+        }
+
+        @keyframes flash {
+
+            0%,
+            100% {
+                background-color: rgba(20, 184, 166, .1)
+            }
+
+            50% {
+                background-color: rgba(20, 184, 166, .3)
+            }
+        }
+    </style>
+</head>
+
+<body class="text-gray-300 antialiased">
+    <nav class="fixed top-0 w-full z-50 bg-[#08080d]/85 backdrop-blur-xl border-b border-surface-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="../index.html" class="flex items-center gap-2"><span class="text-2xl">📡</span><span
+                        class="text-xl font-bold text-white">Prompt<span class="text-brand">Radar</span></span></a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="../index.html" class="text-gray-400 hover:text-white transition text-sm">Home</a>
+                    <a href="../library.html" class="text-gray-400 hover:text-white transition text-sm">Library</a>
+                    <a href="../index.html#get-prompts"
+                        class="bg-brand hover:bg-brand-dark text-white px-5 py-2 rounded-lg text-sm font-semibold transition btn-brand-glow">Get
+                        Free Prompts</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-28 pb-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 mb-16 items-start">
+                <div
+                    class="rounded-2xl overflow-hidden border border-surface-border bg-gradient-to-br from-teal-900/60 via-cyan-800/30 to-slate-900/60 aspect-[3/4] flex items-center justify-center">
+                    <img src="../assets/images/previews/insta-layout-preview.png"
+                        alt="Insta 3x3 editorial grid AI example" class="w-full h-full object-cover"
+                        onerror="this.outerHTML='<span class=\'text-7xl\'>📸</span>'" />
+                </div>
+                <div class="flex flex-col justify-start">
+                    <div class="flex items-center gap-2 text-sm text-gray-500 mb-5">
+                        <a href="../index.html" class="hover:text-white transition">Home</a><span>/</span>
+                        <a href="../library.html" class="hover:text-white transition">Library</a><span>/</span>
+                        <span class="text-gray-300">Women</span><span>/</span>
+                        <span class="text-accent">Insta Layout</span>
+                    </div>
+                    <span
+                        class="inline-flex items-center gap-2 text-xs font-semibold text-accent bg-accent/10 border border-accent/20 px-3 py-1.5 rounded-full mb-4 self-start">📸
+                        Women · Editorial Photography</span>
+                    <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white leading-tight mb-4">Insta
+                        Layout – 3×3 Editorial Photo Grid</h1>
+                    <p class="text-base text-gray-400 leading-relaxed mb-6">9 uniquely composed editorial shots in a
+                        clean 3×3 Instagram grid — B&W close-ups, full-body poses, mid-shots, and expressive angles.
+                        Minimal studio, warm color grade, shallow DOF. Introspective and editorial.</p>
+                    <div id="prompt-box" class="bg-surface-card border border-surface-border rounded-2xl p-5">
+                        <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider mb-3">✏️ The Prompt
+                        </p>
+                        <p id="prompt-text" class="text-gray-200 leading-relaxed text-sm">Editorial 3×3 photo grid in a
+                            clean cream/beige studio. Photo of character as attached image, wearing white tee, jeans,
+                            white sneakers. Large diffused softbox from left-front with subtle floor highlight,
+                            reflector on right for fill, slight rim light from top/right. Shots: (1) very close portrait
+                            B&W with hand reaching to camera, strong foreground blur (85mm, f/1.8, focus on eyes); (2)
+                            full-body on chair centered with negative space (35-50mm, f/5.6); (3) medium close seated
+                            with head tilted back (50mm, f/2.2); (4) mid-shot pulling shirt up over face (50mm, f/2.8);
+                            (5) tight crop showing eyes peeking above shirt (85mm, f/1.8); (6) 3/4 body head
+                            down/scratching neck (50mm, f/4); (7) B&W profile close-up (50-85mm, f/2); (8) distant full
+                            body with chair prop (35mm, f/5.6); (9) close frontal with hands in foreground and
+                            expressive eyes (85mm, f/1.9). Angles: mostly eye-level with selective slight high or low
+                            angles for mood. Capture in RAW, moderate warm color grade, soft contrast, emphasize texture
+                            and shallow DOF in portraits. Mood: introspective, minimal editorial.</p>
+                        <button id="copy-btn" onclick="copyPrompt()"
+                            class="mt-5 w-full bg-accent hover:bg-accent-dark text-white px-6 py-3 rounded-xl font-semibold transition btn-glow flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                            </svg>
+                            <span id="copy-text">Copy Prompt</span>
+                        </button>
+                    </div>
+                    <p class="text-gray-500 text-xs mt-3 text-center">Works best with ChatGPT GPT-4o / Midjourney v7</p>
+                </div>
+            </div>
+            <div class="max-w-4xl mx-auto space-y-12">
+                <div>
+                    <h2 class="text-xl font-bold text-white mb-4">🛠️ Compatible AI Tools</h2>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                        <div class="bg-surface-card border border-surface-border rounded-xl p-4 text-center"><span
+                                class="text-2xl block mb-2">🤖</span>
+                            <p class="text-white font-semibold text-sm">ChatGPT</p>
+                            <p class="text-gray-500 text-xs mt-1">GPT-4o (Best)</p>
+                        </div>
+                        <div class="bg-surface-card border border-surface-border rounded-xl p-4 text-center"><span
+                                class="text-2xl block mb-2">🎨</span>
+                            <p class="text-white font-semibold text-sm">Midjourney</p>
+                            <p class="text-gray-500 text-xs mt-1">v7</p>
+                        </div>
+                        <div class="bg-surface-card border border-surface-border rounded-xl p-4 text-center"><span
+                                class="text-2xl block mb-2">🖼️</span>
+                            <p class="text-white font-semibold text-sm">DALL-E 3</p>
+                            <p class="text-gray-500 text-xs mt-1">Via OpenAI</p>
+                        </div>
+                        <div class="bg-surface-card border border-surface-border rounded-xl p-4 text-center"><span
+                                class="text-2xl block mb-2">✨</span>
+                            <p class="text-white font-semibold text-sm">Leonardo AI</p>
+                            <p class="text-gray-500 text-xs mt-1">Photo Real</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-xl font-bold text-white mb-4">💡 Pro Tips</h2>
+                    <div class="bg-surface-card border border-surface-border rounded-2xl p-6 space-y-4">
+                        <div class="flex gap-3"><span class="text-accent mt-0.5">▸</span>
+                            <p class="text-gray-400">Upload a clear photo of yourself and ask ChatGPT to "use this
+                                person in all 9 shots of the grid."</p>
+                        </div>
+                        <div class="flex gap-3"><span class="text-accent mt-0.5">▸</span>
+                            <p class="text-gray-400">For Midjourney: add "--ar 1:1" for a square Instagram grid and
+                                "--style raw" for realistic photography look.</p>
+                        </div>
+                        <div class="flex gap-3"><span class="text-accent mt-0.5">▸</span>
+                            <p class="text-gray-400">Change "white tee, jeans" to any outfit — a saree, dress, or suit
+                                works equally well with this layout prompt.</p>
+                        </div>
+                        <div class="flex gap-3"><span class="text-accent mt-0.5">▸</span>
+                            <p class="text-gray-400">Add "Kodak Portra 400 film aesthetic" for a warmer, film-grain
+                                editorial feel.</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-xl font-bold text-white mb-6">🔗 Related Prompts</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <a href="fashion-star.html"
+                            class="group bg-surface-card border border-surface-border rounded-2xl overflow-hidden card-hover">
+                            <div
+                                class="aspect-[4/3] bg-gradient-to-br from-gray-900/60 via-zinc-800/40 to-stone-900/60 flex items-center justify-center">
+                                <span class="text-4xl">👗</span></div>
+                            <div class="p-5">
+                                <h3 class="text-white font-bold group-hover:text-brand transition">Cinematic Fashion
+                                    Star</h3>
+                                <p class="text-gray-500 text-sm mt-1">ZARA editorial magazine cover</p>
+                            </div>
+                        </a>
+                        <a href="pencil-sketch.html"
+                            class="group bg-surface-card border border-surface-border rounded-2xl overflow-hidden card-hover">
+                            <div
+                                class="aspect-[4/3] bg-gradient-to-br from-stone-900/60 via-amber-900/20 to-yellow-900/40 flex items-center justify-center">
+                                <span class="text-4xl">✏️</span></div>
+                            <div class="p-5">
+                                <h3 class="text-white font-bold group-hover:text-brand transition">Pencil Sketch
+                                    Portrait</h3>
+                                <p class="text-gray-500 text-sm mt-1">Hand-drawn portrait sketch art</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="border-t border-surface-border py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-2"><span class="text-xl">📡</span><span
+                        class="text-lg font-bold text-white">Prompt<span class="text-brand">Radar</span></span></div>
+                <div class="flex items-center gap-6 text-sm text-gray-600">
+                    <a href="../index.html" class="hover:text-white transition">Home</a>
+                    <a href="../library.html" class="hover:text-white transition">Library</a>
+                </div>
+                <p class="text-gray-700 text-sm">© 2025 PromptRadar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        function copyPrompt() { navigator.clipboard.writeText(document.getElementById('prompt-text').innerText).then(() => { const b = document.getElementById('copy-text'), box = document.getElementById('prompt-box'); b.textContent = '✓ Copied!'; box.classList.add('copied-flash'); setTimeout(() => { b.textContent = 'Copy Prompt'; box.classList.remove('copied-flash'); }, 2000); }) }
+    </script>
+</body>
+
+</html>
